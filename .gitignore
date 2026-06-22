@@ -8,7 +8,6 @@
 
 # IDE settings
 .idea/
-.vscode/
 *.iml
 *.ipr
 *.iws
@@ -19,11 +18,11 @@ Thumbs.db
 
 # Environment and logs
 *.log
-.env
-.env.local
-.env.production
-.env.development
 
 # Uploads directory contents (we keep the directory but ignore files if needed; actually, we can track uploads folder structure but ignore uploaded files)
 uploads/*
 !uploads/.gitkeep
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
